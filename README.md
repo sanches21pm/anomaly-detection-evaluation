@@ -26,7 +26,10 @@ The downloader retrieves the seven NPZ files from the [ADBench repository](https
 - `results/winner_changes.csv` and `results/winner_summary.csv`: changes in top-ranked sets.
 - `results/paired_statistics.csv`: exploratory dataset-level Wilcoxon tests, bootstrap intervals and Holm adjustment.
 
-The supplied experiment also generates the per-split stability file (`stability.csv`) and the two manuscript figures (`fig1.png`, `fig2.png`). These three original files are not yet included in this repository snapshot.
+- `results/stability.csv`: 1,440 per-split paired unit-change measurements.
+- `results/fig1.png` and `results/fig2.png`: figures used in the manuscript.
+
+All three files are included in this repository.
 
 Compare the reproduced CSV summaries with the recorded results. Small floating-point differences are possible. The original run was parallelized across datasets (four workers, one BLAS/OpenMP thread per worker); the supplied script executes the same per-dataset loops sequentially. Runtime measurements depend on hardware and load. Repeated splits are not independent; the synthetic task is excluded from dataset-level inference. The selected datasets do not represent all anomaly-detection settings.
 
